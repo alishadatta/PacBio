@@ -8,8 +8,7 @@ Bioinformatics pipeline for confirming CRISPR-Cas–mediated chromosomal rearran
 * **Practice sequencing dataset:** NCBI BioProject `PRJNA1267949` (`SRR33697456` for line T8; `SRR33697457` for line F8)
 
 ---
-
-## 1. Environment Setup (Conda)
+1. Environment Setup (Conda)
 
 Create the environment with the exact tool versions used in the study:
 
