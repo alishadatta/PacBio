@@ -1,4 +1,4 @@
-# Download Zenodo Scripts from here: https://zenodo.org/records/17185110
+# Download Alessandro Valisi's Scripts from here: https://zenodo.org/records/17185110
 # Download Col-CEN FASTA from here: https://github.com/schatzlab/Col-CEN/blob/main/v1.2/Col-CEN_v1.2.fasta.gz?googsrc=ai-uk
 # Get PacBio Reads
 # Create Conda Environment: 
