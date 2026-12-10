@@ -1,4 +1,3 @@
-#Build Synthetic Reference FASTA
 conda activate pacbio
 conda install -y -c conda-forge biopython
 
