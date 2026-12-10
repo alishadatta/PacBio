@@ -3,3 +3,5 @@
 # Get PacBio Reads
 # Create Conda Environment: 
   conda create -n pacbio -c bioconda -c conda-forge sra-tools minimap2=2.28 sniffles=2.6.2 hifiasm samtools quast
+conda activate pacbio
+conda install -y -c conda-forge -c bioconda ragtag r-base r-circlize r-dplyr r-rcolorbrewer
