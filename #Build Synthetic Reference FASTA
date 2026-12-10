@@ -1,0 +1,16 @@
+#Build Synthetic Reference FASTA
+conda activate pacbio
+conda install -y -c conda-forge biopython
+
+# Index Col-CEN and print exact chromosome IDs and lengths
+samtools faidx Col-CEN_v1.2.fasta
+cut -f1,2 Col-CEN_v1.2.fasta.fai
+python3 zenodo_scripts/"Interchromosomial maker.py"
+• Path to input FASTA file: Col-CEN_v1.2.fasta
+• Which kind of chromosome modification?: 1
+• Which chromosome is the donor?: Chr1
+• Start position on donor chromosome: 32533144
+• End position on donor chromosome: 32540122
+• Which chromosome is the receiver?: Chr3
+• Start position on receiver chromosome: 16212597
+• End position on receiver chromosome: 25743512
